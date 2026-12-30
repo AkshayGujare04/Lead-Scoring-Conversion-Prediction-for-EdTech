@@ -1,14 +1,11 @@
 # Lead Scoring — Conversion Prediction for EdTech
-
-Predicting which leads are most likely to convert into paying customers for an EdTech company (ExtraaLearn), so the sales team can prioritize outreach instead of contacting every lead with equal effort.
+Predicting which leads are most likely to convert into paying customers for an EdTech company (SkillCircle), so the sales team can prioritize outreach instead of contacting every lead with equal effort.
 
 ## Problem Statement
-
 EdTech companies generate large volumes of leads through multiple channels (website, mobile app, referrals, media campaigns), but sales teams have limited bandwidth to follow up with all of them. This project builds a classification model that scores each lead's likelihood of conversion, allowing the sales team to focus on high-probability leads first.
 
 ## Dataset
-
-- **Source:** ExtraaLearn lead data (`ExtraaLearn.csv`)
+- **Source:** SkillCircle lead data (`SkillCircle.csv`)
 - **Size:** 4,612 leads, 15 original features
 - **Target:** `status` (1 = converted, 0 = not converted)
 - **Features include:**
@@ -67,7 +64,7 @@ EdTech companies generate large volumes of leads through multiple channels (webs
 ## How to Run
 
 ```bash
-git clone https://github.com/Tushar-Bhadouria/Lead-Scoring---Conversion-Prediction-for-EdTech.git
+git clone 
 cd Lead-Scoring---Conversion-Prediction-for-EdTech
 pip install -r requirements.txt
 jupyter notebook notebooks/lead_scoring.ipynb
