@@ -64,7 +64,7 @@ EdTech companies generate large volumes of leads through multiple channels (webs
 ## How to Run
 
 ```bash
-git clone 
+git clone https://github.com/AkshayGujare04/Lead-Scoring-Conversion-Prediction-for-EdTech/tree/main#lead-scoring--conversion-prediction-for-edtech
 cd Lead-Scoring---Conversion-Prediction-for-EdTech
 pip install -r requirements.txt
 jupyter notebook notebooks/lead_scoring.ipynb
