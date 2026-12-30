@@ -79,6 +79,3 @@ jupyter notebook notebooks/lead_scoring.ipynb
 - Add threshold tuning based on sales team capacity constraints
 - Feature engineering: engagement composite scores, channel-touchpoint counts
 
-## License
-
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
